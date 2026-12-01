@@ -23,3 +23,5 @@ A zero-dependency local Python simulator (`127.0.0.1` only) demonstrating how an
    - `watch` — Continuously poll raw Modbus TCP registers
    - `wr 0 2500` — Write `2500` to Holding Register `0` (Target RPM)
    - `wc 0 0` — Write `0` to Coil `0` (Engine Run/Stop)
+
+
